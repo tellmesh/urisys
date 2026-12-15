@@ -188,6 +188,11 @@ def pack_specs() -> dict[str, PackSpec]:
         repo_readme="kv:// and log:// URI packs — shared state and system introspection.",
     )
 
+    specs["urilease"] = _pack(
+        "urilease",
+        repo_readme="lease:// URI capability pack — multi-agent change-lease authority.",
+    )
+
     specs["uristepper"] = _pack(
         "uristepper",
         repo_readme="stepper:// URI capability pack.",
@@ -230,6 +235,7 @@ SIBLING_ONLY = frozenset(
         "urikvmedge",
         "urienv",
         "urikv",
+        "urilease",
         "urishell",
         "uriscreen",
         "urirdp",

@@ -25,6 +25,7 @@ DEFAULT_PACKAGES = {
     "him": "urihim",
     "ocr": "uriocr",
     "webrtc": "uriwebrtc",
+    "lease": "urilease",
 }
 
 DEFAULT_EVENTS_PATH = "output/urisys-events.jsonl"

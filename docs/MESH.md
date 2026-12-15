@@ -117,6 +117,7 @@ Przykład end-to-end: [markpact-pololu](https://github.com/tellmesh/markpact-pol
 | `stt://` `webrtc://` `message://` | [uristt](https://github.com/tellmesh/uristt) [uriwebrtc](https://github.com/tellmesh/uriwebrtc) [urimessage](https://github.com/tellmesh/urimessage) | [urisys-automation-lab](https://github.com/tellmesh/urisys-automation-lab) | 8099 |
 | `mail://` `office://` | [urimail](https://github.com/tellmesh/urimail) [urioffice](https://github.com/tellmesh/urioffice) | — | — |
 | `vql://` | [urivql](https://github.com/tellmesh/urivql) | forward worker | — |
+| `lease://` | [urilease](https://github.com/tellmesh/urilease) | `urilease serve` (systemd loopback) | 8799 |
 
 Pełna tabela layoutu: [`PACKAGES.md`](PACKAGES.md).
 

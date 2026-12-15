@@ -31,6 +31,7 @@ _SCHEME_ADAPTERS: dict[str, str] = {
     "browser": "uribrowserdocker",
     "shell": "urishell",
     "env": "urienv",
+    "lease": "urilease",
 }
 
 _PLATFORM_ENV: dict[str, str] = {
